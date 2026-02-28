@@ -1,0 +1,9 @@
+function Projects() {
+  return (
+    <section id="projects">
+      <h2>Projects</h2>
+      <p>Movie App, Recipe App, Portfolio Website</p>
+    </section>
+  );
+}
+export default Projects;
